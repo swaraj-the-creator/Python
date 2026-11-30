@@ -15,7 +15,7 @@ SIGNAL_CHANGE_EVENT = pygame.USEREVENT + 2
 ROAD = pygame.Color("black")
 WHITE = pygame.Color("white")
 YELLOW = pygame.Color("yellow")
-BLUE = pygame.Color("blue")
+BLUE = pygame.Color("lightblue")
 ORANGE = pygame.Color("orange")
  
 RED = pygame.Color("red")
@@ -153,7 +153,7 @@ while running:
         20
     )
 
-    pygame.draw.rect(screen,pygame.Color("black"),(0,330,1000,60))
+    pygame.draw.rect(screen,pygame.Color("black"),(0,350,1000,50))
  
     # Draw all sprites
     all_sprites.draw(screen)
