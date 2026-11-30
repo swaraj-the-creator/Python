@@ -20,7 +20,7 @@ class Sprite(pygame.sprite.Sprite):
         self.image = pygame.Surface([width,hieght])
         self.image.fill(color)
         self.rect = self.image.get_rect()
-        self.velocity = [random.choices([-1,1]),random.choices([-1,1])]
+        self.velocity = [random.choice([-1,1]),random.choice([-1,1])]
     def update(self):
         self.rect.move_ip(self.velocity)
         boundary_hit = False
