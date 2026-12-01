@@ -30,7 +30,7 @@ sprite1 = Sprite(pygame.Color('black'),20,30)
 sprite1.rect.x, sprite1.rect.y = random.randint(0,SCREEN_WIDTH - sprite1.rect.width),random.randint(0,SCREEN_HIEGHT - sprite1.rect.height)
 all_sprites.add(sprite1)
 
-sprite2 = Sprite(pygame.Color('black'),20,30)
+sprite2 = Sprite(pygame.Color('red'),20,30)
 sprite2.rect.x, sprite2.rect.y = random.randint(0,SCREEN_WIDTH - sprite2.rect.width),random.randint(0,SCREEN_HIEGHT - sprite2.rect.height)
 all_sprites.add(sprite2)
 
@@ -45,9 +45,9 @@ while running:
 
     if not won:
         keys = pygame.key.get_pressed()
-        x_change = (keys[pygame.K_RIGHT] - keys[pygame.K_LEFT]) + MOVEMENT_SPEED
-        y_change = (keys[pygame.K_DOWN] - keys[pygame.K_UP]) + MOVEMENT_SPEED
-        sprite1.move(x_change,y_change)
+        x_change = (int(keys[pygame.K_RIGHT]) - int(keys[pygame.K_LEFT])) * MOVEMENT_SPEED
+        y_change = (int(keys[pygame.K_DOWN]) - int(keys[pygame.K_UP])) * MOVEMENT_SPEED
+        sprite1.move(x_change, y_change)
 
         if sprite1.rect.colliderect(sprite2.rect):
             all_sprites.remove(sprite2)
@@ -66,6 +66,6 @@ while running:
 
     pygame.display.flip()
 
-    clock.tick(90)
+    clock.tick(180)
 
 pygame.quit()
