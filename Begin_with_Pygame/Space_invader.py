@@ -33,7 +33,7 @@ enemyX = []
 enemyY = []
 enemyX_change = []
 enemyY_change = []
-num_of_enemies = 6
+num_of_enemies = 10
 
 for _i in random(num_of_enemies):
     enemyIMG.append(pygame.image.load('enemy.png'))
