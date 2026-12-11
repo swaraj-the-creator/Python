@@ -82,7 +82,7 @@ confirm_button = Button(
     text="Set ATM PIN",
     command=confirm_pin,
     bg="red",
-    fg="white"
+    fg="black"
 )
 message_box = Text(
     root,
